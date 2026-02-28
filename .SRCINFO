@@ -1,0 +1,15 @@
+pkgbase = qcom-chicdk-kodiak
+	pkgdesc = Qualcomm CHI-CDK camera prebuilt for Kodiak (QCM6490)
+	pkgver = 1.0.12
+	pkgrel = 1
+	url = https://softwarecenter.qualcomm.com
+	arch = aarch64
+	license = LicenseRef-Qualcomm-Proprietary
+	depends = qcom-camx-kodiak
+	depends = qcom-adreno-opencl-bin
+	depends = ocl-icd
+	options = !strip
+	source = https://qartifactory-edge.qualcomm.com/artifactory/qsc_releases/software/chip/component/camx.qclinux.0.0/260224.1/prebuilt_yocto/chicdk-kodiak_1.0.12_armv8-2a.tar.gz
+	sha256sums = 56c96dc899c9c71a66025b5ffa055c99eca5e77619ea21d3349e1f257c76e510
+
+pkgname = qcom-chicdk-kodiak
